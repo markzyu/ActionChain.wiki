@@ -1,10 +1,10 @@
 ## We turn this tangled thought:
 
-![](https://www.dropbox.com/s/beoyy01pwdr29bp/IMG_0435.png?dl=0)
+![img_0435](https://cloud.githubusercontent.com/assets/7296488/12837276/8ef590a2-cb86-11e5-8b02-c4c40f6805bd.png)
 
 ## into this linear, straightforward one:
 
-![](https://www.dropbox.com/s/bbxta3u7tb2hduq/IMG_0445.png?dl=0)
+![img_0445](https://cloud.githubusercontent.com/assets/7296488/12837277/92e391fa-cb86-11e5-8fcc-62fd0620c0ed.png)
 
 ## Under the hood
 The following picture is the illustration of how this class (is supposed to) run different code blocks (PureAction objects) on "W" (Worker) thread and "User" (UI/Main) thread.
